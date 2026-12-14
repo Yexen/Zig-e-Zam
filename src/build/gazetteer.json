@@ -1,0 +1,790 @@
+{
+ "_about": "Built-in gazetteer for Control names that no Places/Regions row resolves. Points only (approximate centres), never borders. Entries with alias_of point at an existing atlas row instead of carrying coordinates. Sources: none of these coordinates is from Pleiades/GeoNames lookups; each is marked approximate and unsourced, to be replaced by a cited Places/Regions row.",
+ "entries": [
+  {
+   "id": "gaz-persis",
+   "name_en": "Persis",
+   "aliases": [],
+   "alias_of": "Fars (Pars)",
+   "source": "old or variant name of an existing atlas row"
+  },
+  {
+   "id": "gaz-ecbatana",
+   "name_en": "Ecbatana",
+   "aliases": [
+    "Hagmatana"
+   ],
+   "alias_of": "Hamadan",
+   "source": "old or variant name of an existing atlas row"
+  },
+  {
+   "id": "gaz-mesopotamia",
+   "name_en": "Mesopotamia",
+   "aliases": [
+    "Iraq",
+    "Babylonia"
+   ],
+   "alias_of": "Mesopotamia: Asoristan and the Sawad ('Iraq-e 'Arab)",
+   "source": "old or variant name of an existing atlas row"
+  },
+  {
+   "id": "gaz-zabolestan",
+   "name_en": "Zabolestan",
+   "aliases": [
+    "Zabulistan"
+   ],
+   "alias_of": "Arachosia (Rokhkhaj) and Zabolestan",
+   "source": "old or variant name of an existing atlas row"
+  },
+  {
+   "id": "gaz-shirvan",
+   "name_en": "Shirvan",
+   "aliases": [],
+   "alias_of": "Arran (and Shirvan)",
+   "source": "old or variant name of an existing atlas row"
+  },
+  {
+   "id": "gaz-diyarbakr",
+   "name_en": "Diyarbakir",
+   "aliases": [
+    "Diyarbakr",
+    "Amida"
+   ],
+   "alias_of": "Amida (Diyarbakır)",
+   "source": "old or variant name of an existing atlas row"
+  },
+  {
+   "id": "gaz-seleucia",
+   "name_en": "Seleucia",
+   "aliases": [],
+   "alias_of": "Seleucia on the Tigris",
+   "source": "old or variant name of an existing atlas row"
+  },
+  {
+   "id": "gaz-abarshahr",
+   "name_en": "Abarshahr",
+   "aliases": [],
+   "alias_of": "Nishapur",
+   "source": "old or variant name of an existing atlas row"
+  },
+  {
+   "id": "gaz-ctesiphon",
+   "name_en": "Ctesiphon",
+   "aliases": [
+    "Mada'in"
+   ],
+   "alias_of": "Ctesiphon (Mada'in)",
+   "source": "old or variant name of an existing atlas row"
+  },
+  {
+   "id": "gaz-lydia",
+   "name_en": "Lydia",
+   "name_fa": "لیدیه",
+   "aliases": [
+    "Sardis"
+   ],
+   "lat": 38.5,
+   "lon": 28.0,
+   "kind": "region",
+   "source": "approximate centre, unsourced"
+  },
+  {
+   "id": "gaz-asiaminor",
+   "name_en": "Asia Minor",
+   "name_fa": "آسیای صغیر",
+   "aliases": [
+    "Anatolia"
+   ],
+   "lat": 39.0,
+   "lon": 32.5,
+   "kind": "region",
+   "source": "approximate centre, unsourced"
+  },
+  {
+   "id": "gaz-egypt",
+   "name_en": "Egypt",
+   "name_fa": "مصر",
+   "aliases": [],
+   "lat": 27.5,
+   "lon": 31.0,
+   "kind": "region",
+   "source": "approximate centre, unsourced"
+  },
+  {
+   "id": "gaz-indus",
+   "name_en": "Indus valley",
+   "name_fa": "دره سند",
+   "aliases": [
+    "Indus",
+    "Sind",
+    "Hindush"
+   ],
+   "lat": 27.0,
+   "lon": 68.5,
+   "kind": "region",
+   "source": "approximate centre, unsourced"
+  },
+  {
+   "id": "gaz-saka",
+   "name_en": "Saka lands",
+   "name_fa": "سرزمین سکاها",
+   "aliases": [
+    "Saka"
+   ],
+   "lat": 43.0,
+   "lon": 70.0,
+   "kind": "region",
+   "source": "approximate centre, unsourced"
+  },
+  {
+   "id": "gaz-thrace",
+   "name_en": "Thrace",
+   "name_fa": "تراکیه",
+   "aliases": [],
+   "lat": 41.8,
+   "lon": 26.0,
+   "kind": "region",
+   "source": "approximate centre, unsourced"
+  },
+  {
+   "id": "gaz-macedonia",
+   "name_en": "Macedonia",
+   "name_fa": "مقدونیه",
+   "aliases": [],
+   "lat": 40.7,
+   "lon": 22.3,
+   "kind": "region",
+   "source": "approximate centre, unsourced"
+  },
+  {
+   "id": "gaz-parthia",
+   "name_en": "Parthia",
+   "name_fa": "پارت",
+   "aliases": [
+    "Parthava"
+   ],
+   "lat": 37.2,
+   "lon": 58.0,
+   "kind": "region",
+   "source": "approximate centre, unsourced"
+  },
+  {
+   "id": "gaz-elymais",
+   "name_en": "Elymais",
+   "name_fa": "الیمایی",
+   "aliases": [],
+   "lat": 32.0,
+   "lon": 49.5,
+   "kind": "region",
+   "source": "approximate centre, unsourced"
+  },
+  {
+   "id": "gaz-mannea",
+   "name_en": "Mannea",
+   "name_fa": "مانا",
+   "aliases": [],
+   "lat": 36.7,
+   "lon": 46.2,
+   "kind": "region",
+   "source": "approximate centre, unsourced"
+  },
+  {
+   "id": "gaz-syria",
+   "name_en": "Syria",
+   "name_fa": "شام",
+   "aliases": [],
+   "lat": 35.0,
+   "lon": 38.5,
+   "kind": "region",
+   "source": "approximate centre, unsourced"
+  },
+  {
+   "id": "gaz-yemen",
+   "name_en": "Yemen",
+   "name_fa": "یمن",
+   "aliases": [],
+   "lat": 15.4,
+   "lon": 45.0,
+   "kind": "region",
+   "source": "approximate centre, unsourced"
+  },
+  {
+   "id": "gaz-oman",
+   "name_en": "Oman",
+   "name_fa": "عمان",
+   "aliases": [],
+   "lat": 21.5,
+   "lon": 57.0,
+   "kind": "region",
+   "source": "approximate centre, unsourced"
+  },
+  {
+   "id": "gaz-india",
+   "name_en": "India",
+   "name_fa": "هند",
+   "aliases": [],
+   "lat": 26.0,
+   "lon": 77.0,
+   "kind": "region",
+   "source": "approximate centre, unsourced"
+  },
+  {
+   "id": "gaz-georgia",
+   "name_en": "Georgia",
+   "name_fa": "گرجستان",
+   "aliases": [],
+   "lat": 42.0,
+   "lon": 43.5,
+   "kind": "region",
+   "source": "approximate centre, unsourced"
+  },
+  {
+   "id": "gaz-daghestan",
+   "name_en": "Daghestan",
+   "name_fa": "داغستان",
+   "aliases": [],
+   "lat": 42.5,
+   "lon": 47.0,
+   "kind": "region",
+   "source": "approximate centre, unsourced"
+  },
+  {
+   "id": "gaz-semirechye",
+   "name_en": "Semirechye",
+   "name_fa": "هفت‌آب",
+   "aliases": [
+    "Haft Ab"
+   ],
+   "lat": 44.0,
+   "lon": 77.0,
+   "kind": "region",
+   "source": "approximate centre, unsourced"
+  },
+  {
+   "id": "gaz-guzgan",
+   "name_en": "Guzgan",
+   "name_fa": "گوزگان",
+   "aliases": [
+    "Juzjan",
+    "Gozgan"
+   ],
+   "lat": 35.9,
+   "lon": 65.5,
+   "kind": "region",
+   "source": "approximate centre, unsourced"
+  },
+  {
+   "id": "gaz-qumes",
+   "name_en": "Qumes",
+   "name_fa": "قومس",
+   "aliases": [
+    "Qumis",
+    "Komisene"
+   ],
+   "lat": 36.2,
+   "lon": 54.0,
+   "kind": "region",
+   "source": "approximate centre, unsourced"
+  },
+  {
+   "id": "gaz-badghis",
+   "name_en": "Badghis",
+   "name_fa": "بادغیس",
+   "aliases": [],
+   "lat": 35.2,
+   "lon": 63.4,
+   "kind": "region",
+   "source": "approximate centre, unsourced"
+  },
+  {
+   "id": "gaz-jovayn",
+   "name_en": "Jovayn",
+   "name_fa": "جوین",
+   "aliases": [
+    "Juvayn"
+   ],
+   "lat": 36.6,
+   "lon": 57.4,
+   "kind": "region",
+   "source": "approximate centre, unsourced"
+  },
+  {
+   "id": "gaz-ahvaz",
+   "name_en": "Ahvaz",
+   "name_fa": "اهواز",
+   "aliases": [],
+   "lat": 31.32,
+   "lon": 48.67,
+   "kind": "city",
+   "source": "approximate modern-city coordinates, unsourced"
+  },
+  {
+   "id": "gaz-amol",
+   "name_en": "Amol",
+   "name_fa": "آمل",
+   "aliases": [],
+   "lat": 36.47,
+   "lon": 52.35,
+   "kind": "city",
+   "source": "approximate modern-city coordinates, unsourced"
+  },
+  {
+   "id": "gaz-ardabil",
+   "name_en": "Ardabil",
+   "name_fa": "اردبیل",
+   "aliases": [],
+   "lat": 38.25,
+   "lon": 48.3,
+   "kind": "city",
+   "source": "approximate modern-city coordinates, unsourced"
+  },
+  {
+   "id": "gaz-basra",
+   "name_en": "Basra",
+   "name_fa": "بصره",
+   "aliases": [],
+   "lat": 30.51,
+   "lon": 47.81,
+   "kind": "city",
+   "source": "approximate modern-city coordinates, unsourced"
+  },
+  {
+   "id": "gaz-kufa",
+   "name_en": "Kufa",
+   "name_fa": "کوفه",
+   "aliases": [],
+   "lat": 32.03,
+   "lon": 44.4,
+   "kind": "city",
+   "source": "approximate modern-city coordinates, unsourced"
+  },
+  {
+   "id": "gaz-yazd",
+   "name_en": "Yazd",
+   "name_fa": "یزد",
+   "aliases": [],
+   "lat": 31.9,
+   "lon": 54.37,
+   "kind": "city",
+   "source": "approximate modern-city coordinates, unsourced"
+  },
+  {
+   "id": "gaz-sari",
+   "name_en": "Sari",
+   "name_fa": "ساری",
+   "aliases": [],
+   "lat": 36.56,
+   "lon": 53.06,
+   "kind": "city",
+   "source": "approximate modern-city coordinates, unsourced"
+  },
+  {
+   "id": "gaz-antioch",
+   "name_en": "Antioch",
+   "name_fa": "انطاکیه",
+   "aliases": [],
+   "lat": 36.2,
+   "lon": 36.16,
+   "kind": "city",
+   "source": "approximate modern-city coordinates, unsourced"
+  },
+  {
+   "id": "gaz-jerusalem",
+   "name_en": "Jerusalem",
+   "name_fa": "اورشلیم",
+   "aliases": [],
+   "lat": 31.78,
+   "lon": 35.23,
+   "kind": "city",
+   "source": "approximate modern-city coordinates, unsourced"
+  },
+  {
+   "id": "gaz-edessa",
+   "name_en": "Edessa",
+   "name_fa": "ادسا",
+   "aliases": [
+    "Urfa"
+   ],
+   "lat": 37.16,
+   "lon": 38.79,
+   "kind": "city",
+   "source": "approximate modern-city coordinates, unsourced"
+  },
+  {
+   "id": "gaz-aleppo",
+   "name_en": "Aleppo",
+   "name_fa": "حلب",
+   "aliases": [],
+   "lat": 36.2,
+   "lon": 37.16,
+   "kind": "city",
+   "source": "approximate modern-city coordinates, unsourced"
+  },
+  {
+   "id": "gaz-hatra",
+   "name_en": "Hatra",
+   "name_fa": "هترا",
+   "aliases": [],
+   "lat": 35.59,
+   "lon": 42.72,
+   "kind": "city",
+   "source": "approximate centre, unsourced"
+  },
+  {
+   "id": "gaz-harran",
+   "name_en": "Harran",
+   "name_fa": "حران",
+   "aliases": [
+    "Carrhae"
+   ],
+   "lat": 36.86,
+   "lon": 39.03,
+   "kind": "city",
+   "source": "approximate centre, unsourced"
+  },
+  {
+   "id": "gaz-kashgar",
+   "name_en": "Kashgar",
+   "name_fa": "کاشغر",
+   "aliases": [],
+   "lat": 39.47,
+   "lon": 75.99,
+   "kind": "city",
+   "source": "approximate modern-city coordinates, unsourced"
+  },
+  {
+   "id": "gaz-khotan",
+   "name_en": "Khotan",
+   "name_fa": "ختن",
+   "aliases": [],
+   "lat": 37.11,
+   "lon": 79.93,
+   "kind": "city",
+   "source": "approximate modern-city coordinates, unsourced"
+  },
+  {
+   "id": "gaz-shushtar",
+   "name_en": "Shushtar",
+   "name_fa": "شوشتر",
+   "aliases": [],
+   "lat": 32.05,
+   "lon": 48.85,
+   "kind": "city",
+   "source": "approximate modern-city coordinates, unsourced"
+  },
+  {
+   "id": "gaz-dinavar",
+   "name_en": "Dinavar",
+   "name_fa": "دینور",
+   "aliases": [],
+   "lat": 34.6,
+   "lon": 47.43,
+   "kind": "city",
+   "source": "approximate centre, unsourced"
+  },
+  {
+   "id": "gaz-lar",
+   "name_en": "Lar",
+   "name_fa": "لار",
+   "aliases": [],
+   "lat": 27.68,
+   "lon": 54.34,
+   "kind": "city",
+   "source": "approximate modern-city coordinates, unsourced"
+  },
+  {
+   "id": "gaz-bost",
+   "name_en": "Bost",
+   "name_fa": "بست",
+   "aliases": [
+    "Bust",
+    "Lashkari Bazar"
+   ],
+   "lat": 31.56,
+   "lon": 64.36,
+   "kind": "city",
+   "source": "approximate centre, unsourced"
+  },
+  {
+   "id": "gaz-kabul",
+   "name_en": "Kabul",
+   "name_fa": "کابل",
+   "aliases": [],
+   "lat": 34.53,
+   "lon": 69.17,
+   "kind": "city",
+   "source": "approximate modern-city coordinates, unsourced"
+  },
+  {
+   "id": "gaz-bamiyan",
+   "name_en": "Bamiyan",
+   "name_fa": "بامیان",
+   "aliases": [],
+   "lat": 34.82,
+   "lon": 67.83,
+   "kind": "city",
+   "source": "approximate modern-city coordinates, unsourced"
+  },
+  {
+   "id": "gaz-nahavand",
+   "name_en": "Nahavand",
+   "name_fa": "نهاوند",
+   "aliases": [
+    "Nehavand"
+   ],
+   "lat": 34.19,
+   "lon": 48.37,
+   "kind": "city",
+   "source": "approximate modern-city coordinates, unsourced"
+  },
+  {
+   "id": "gaz-golpayegan",
+   "name_en": "Golpayegan",
+   "name_fa": "گلپایگان",
+   "aliases": [],
+   "lat": 33.45,
+   "lon": 50.29,
+   "kind": "city",
+   "source": "approximate modern-city coordinates, unsourced"
+  },
+  {
+   "id": "gaz-uruk",
+   "name_en": "Uruk",
+   "name_fa": "اوروک",
+   "aliases": [],
+   "lat": 31.32,
+   "lon": 45.64,
+   "kind": "city",
+   "source": "approximate centre, unsourced"
+  },
+  {
+   "id": "gaz-amasya",
+   "name_en": "Amasya",
+   "name_fa": "آماسیه",
+   "aliases": [],
+   "lat": 40.65,
+   "lon": 35.83,
+   "kind": "city",
+   "source": "approximate modern-city coordinates, unsourced"
+  },
+  {
+   "id": "gaz-termez",
+   "name_en": "Termez",
+   "name_fa": "ترمذ",
+   "aliases": [
+    "Termeḏ",
+    "Tirmidh"
+   ],
+   "lat": 37.22,
+   "lon": 67.28,
+   "kind": "city",
+   "source": "approximate modern-city coordinates, unsourced"
+  },
+  {
+   "id": "gaz-talas",
+   "name_en": "Talas",
+   "name_fa": "طراز",
+   "aliases": [],
+   "lat": 42.52,
+   "lon": 72.24,
+   "kind": "city",
+   "source": "approximate modern-city coordinates, unsourced"
+  },
+  {
+   "id": "gaz-isfijab",
+   "name_en": "Isfijab",
+   "name_fa": "اسفیجاب",
+   "aliases": [
+    "Sayram"
+   ],
+   "lat": 42.3,
+   "lon": 69.6,
+   "kind": "city",
+   "source": "approximate centre, unsourced"
+  },
+  {
+   "id": "gaz-balasagun",
+   "name_en": "Balasagun",
+   "name_fa": "بلاساغون",
+   "aliases": [],
+   "lat": 42.75,
+   "lon": 75.25,
+   "kind": "city",
+   "source": "approximate centre, unsourced"
+  },
+  {
+   "id": "gaz-shash",
+   "name_en": "Shash",
+   "name_fa": "چاچ",
+   "aliases": [
+    "Chach",
+    "Tashkent"
+   ],
+   "lat": 41.3,
+   "lon": 69.24,
+   "kind": "city",
+   "source": "approximate modern-city coordinates, unsourced"
+  },
+  {
+   "id": "gaz-paykand",
+   "name_en": "Paykand",
+   "name_fa": "بیکند",
+   "aliases": [
+    "Paykend",
+    "Baykand"
+   ],
+   "lat": 39.75,
+   "lon": 64.18,
+   "kind": "city",
+   "source": "approximate centre, unsourced"
+  },
+  {
+   "id": "gaz-ghojdovan",
+   "name_en": "Ghojdovan",
+   "name_fa": "غجدوان",
+   "aliases": [
+    "Ghijduvan"
+   ],
+   "lat": 40.1,
+   "lon": 64.68,
+   "kind": "city",
+   "source": "approximate modern-city coordinates, unsourced"
+  },
+  {
+   "id": "gaz-qosdar",
+   "name_en": "Qosdar",
+   "name_fa": "قصدار",
+   "aliases": [
+    "Khuzdar"
+   ],
+   "lat": 27.8,
+   "lon": 66.6,
+   "kind": "city",
+   "source": "approximate modern-city coordinates, unsourced"
+  },
+  {
+   "id": "gaz-jajarm",
+   "name_en": "Jajarm",
+   "name_fa": "جاجرم",
+   "aliases": [],
+   "lat": 36.95,
+   "lon": 56.38,
+   "kind": "city",
+   "source": "approximate modern-city coordinates, unsourced"
+  },
+  {
+   "id": "gaz-baku",
+   "name_en": "Baku",
+   "name_fa": "باکو",
+   "aliases": [],
+   "lat": 40.41,
+   "lon": 49.87,
+   "kind": "city",
+   "source": "approximate modern-city coordinates, unsourced"
+  },
+  {
+   "id": "gaz-nakhjavan",
+   "name_en": "Nakhjavan",
+   "name_fa": "نخجوان",
+   "aliases": [
+    "Nakhchivan"
+   ],
+   "lat": 39.21,
+   "lon": 45.41,
+   "kind": "city",
+   "source": "approximate modern-city coordinates, unsourced"
+  },
+  {
+   "id": "gaz-erevan",
+   "name_en": "Erevan",
+   "name_fa": "ایروان",
+   "aliases": [
+    "Yerevan",
+    "Iravan"
+   ],
+   "lat": 40.18,
+   "lon": 44.51,
+   "kind": "city",
+   "source": "approximate modern-city coordinates, unsourced"
+  },
+  {
+   "id": "gaz-ordubad",
+   "name_en": "Ordubad",
+   "name_fa": "اردوباد",
+   "aliases": [],
+   "lat": 38.91,
+   "lon": 46.03,
+   "kind": "city",
+   "source": "approximate modern-city coordinates, unsourced"
+  },
+  {
+   "id": "gaz-arrapkhe",
+   "name_en": "Arrapkhe",
+   "name_fa": "اراپخا",
+   "aliases": [
+    "Arrapha",
+    "Kirkuk"
+   ],
+   "lat": 35.47,
+   "lon": 44.39,
+   "kind": "city",
+   "source": "approximate centre, unsourced"
+  },
+  {
+   "id": "gaz-hilla",
+   "name_en": "Hilla",
+   "name_fa": "حله",
+   "aliases": [
+    "Hella"
+   ],
+   "lat": 32.48,
+   "lon": 44.42,
+   "kind": "city",
+   "source": "approximate modern-city coordinates, unsourced"
+  },
+  {
+   "id": "gaz-bisotun",
+   "name_en": "Bisotun",
+   "name_fa": "بیستون",
+   "aliases": [
+    "Behistun"
+   ],
+   "lat": 34.39,
+   "lon": 47.44,
+   "kind": "city",
+   "source": "approximate centre, unsourced"
+  },
+  {
+   "id": "gaz-lahore",
+   "name_en": "Lahore",
+   "name_fa": "لاهور",
+   "aliases": [],
+   "lat": 31.55,
+   "lon": 74.34,
+   "kind": "city",
+   "source": "approximate modern-city coordinates, unsourced"
+  },
+  {
+   "id": "gaz-karnal",
+   "name_en": "Karnal",
+   "name_fa": "کرنال",
+   "aliases": [],
+   "lat": 29.69,
+   "lon": 76.98,
+   "kind": "city",
+   "source": "approximate modern-city coordinates, unsourced"
+  },
+  {
+   "id": "gaz-qasrshirin",
+   "name_en": "Qasr-e Shirin",
+   "name_fa": "قصر شیرین",
+   "aliases": [
+    "Qasr Shirin"
+   ],
+   "lat": 34.52,
+   "lon": 45.58,
+   "kind": "city",
+   "source": "approximate modern-city coordinates, unsourced"
+  }
+ ]
+}
